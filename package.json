@@ -1,0 +1,42 @@
+{
+  "name": "customer-panel",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/cli": "^8.3.0",
+    "@capacitor/core": "^8.3.0",
+    "@ionic/react": "^8.8.2",
+    "@ionic/react-router": "^8.8.2",
+    "@reduxjs/toolkit": "^2.11.2",
+    "antd": "^6.2.3",
+    "axios": "^1.13.4",
+    "framer-motion": "^12.34.3",
+    "ionicons": "^8.0.13",
+    "lodash": "^4.17.23",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-redux": "^9.2.0",
+    "react-router": "5.3.4",
+    "react-router-dom": "5.3.4",
+    "socket.io-client": "^4.8.3",
+    "styled-components": "^6.3.9"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.2.4"
+  }
+}

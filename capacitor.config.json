@@ -1,0 +1,5 @@
+{
+  "appId": "com.localservices.app",
+  "appName": "Local Services App",
+  "webDir": "dist"
+}

@@ -1,0 +1,29 @@
+/* QuickServe theme */
+:root {
+  --color-primary: #669e71;
+  --color-primary-light: #3d6b5a;
+  --color-accent: #7ABF6F;
+  --color-accent-soft: #9dd194;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5c5c5c;
+  --color-bg: #fafaf8;
+  --color-bg-card: #2E4E42;
+  --color-white: #fff;
+  --color-off-white: #f5f5f0;
+  --font-heading: 'Georgia', 'Times New Roman', serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --shadow-sm: 0 1px 4px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(46, 78, 66, 0.15);
+  --radius: 8px;
+  /* Footer (light yellow bg, green text) */
+  --color-footer-bg: #faf8e8;
+  --color-footer-text: #2E4E42;
+  --color-footer-heading: #2a4a3e;
+  --color-footer-link: #2E4E42;
+  --color-footer-light: #2E4E42;
+  /* Dark footer — web & mobile */
+  --color-footer-dark-bg: #121212;
+  --color-footer-dark-text: #ffffff;
+  --color-footer-dark-accent: #58a6ff;
+  --color-footer-dark-muted: #8b949e;
+}
